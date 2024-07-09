@@ -1,6 +1,6 @@
 # Observatório Nacional de Segurança Cibernética
 
-**Table of content:**
+**Menu:**
 
 - [Existência](#existência)
 - [Missão](#missão)
