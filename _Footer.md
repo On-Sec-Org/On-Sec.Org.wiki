@@ -7,12 +7,13 @@ O On-Sec.Org é uma organização sem fins lucrativos dedicada à proteção con
 **Contato:**
 - E-mail: [contato@on-sec.org](mailto:contato@on-sec.org)
 - Análises de ameaças: [lab@on-sec.org](mailto:lab@on-sec.org)
+
 **Serviços DNS:**
 - Navegadores e Smartphones (HTTPS): [https://ww2a0w3n9d.cloudflare-gateway.com/dns-query](https://ww2a0w3n9d.cloudflare-gateway.com/dns-query)
 - Roteadores (IPv6): 2a06:98c1:54::16:9c8d
 
 **Denúncias e Relatórios:**
-Envie URLs suspeitas para [lab@on-sec.org](mailto:lab@on-sec.org) com informações completas para análise. 
+- Envie URLs suspeitas para [lab@on-sec.org](mailto:lab@on-sec.org) com informações completas para análise. 
 Receba relatórios detalhados sobre ameaças cibernéticas no Brasil e fique informado sobre o nível de ameaça atual.
 ---
 
