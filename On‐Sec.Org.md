@@ -1,110 +1,93 @@
-# markdown wiki template
-
-This is a template to be cloned to quickly set up a repository for keeping documentation in [Markdown](https://en.wikipedia.org/wiki/Markdown).
-
-Specifically, it arranges how image files are handled.
-
-Additionally, it provides some handy settings for VS Code users.
-
-You may remove `.markdown-wiki-template` directory if you don't need this documentation.
+# Observatório Nacional de Segurança Cibernética
 
 **Table of content:**
 
-- [Prerequisites](#prerequisites)
-- [Get started](#get-started)
-- [Images](#images)
-  - [`.images` directory](#images-directory)
-  - [`pre-commit` hook](#pre-commit-hook)
-- [markdownlint](#markdownlint)
-- [VS Code](#vs-code)
-  - [VS Code internal settings](#vs-code-internal-settings)
-  - ["Paste Image" extenstion](#paste-image-extenstion)
-  - ["Markdown All in One" extension](#markdown-all-in-one-extension)
-  - ["markdownlint" extension](#markdownlint-extension)
+- [Existência](#existência)
+- [Missão](#missão)
+- [Níveis de Ameaça](#níveis-de-ameaça)
+- [Proteção DNS](#proteção-dns)
+- [Lab Análises de Ameaças](#lab-análises-de-ameaças)
+- [Relatórios](#relatórios)
 
-## Prerequisites
+## Existência
 
-- OS: GNU Linux / Mac (though it's not tested for Mac yet - it _**should**_ work there)
-- `git` available on `$PATH`
+O On-Sec.Org, uma organização sem fins lucrativos com foco nacional, foi criado como resposta às crescentes ameaças cibernéticas que afetam indivíduos e organizações em todo o mundo. Seu objetivo principal é proteger as pessoas e orientá-las para uma vida mais segura no meio digital.
 
-## Get started
+## Missão
 
-Download this repository to your local machine:
+Reconhecemos que muitos se sentem desamparados diante das complexidades e dos perigos do ambiente online. Por isso, nossa missão é oferecer apoio, ferramentas e conhecimento necessários para que todos possam navegar na internet de forma segura e confiante, minimizando os riscos e enfrentando as ameaças cibernéticas com eficácia.
 
-```shell
-git clone https://github.com/vsudakov/markdown-wiki-template.git
-```
+Desenvolvemos mecanismos simples de segurança que são fáceis de usar e trazem grandes benefícios. Essas soluções foram projetadas para proporcionar uma proteção robusta sem complicar a vida dos usuários, garantindo que todos possam se beneficiar de uma navegação online mais segura.
 
-## Images
+## Níveis de Ameaça
 
-### `.images` directory
+### Nível Atual de Ameaças - "Azul"
 
-Keep all images in `.images` directory of the project root. This allows moving markdown documents across any subdirectories without the need to update links to images.
+Cada um desses níveis fornece uma visão clara e precisa do estado atual das ameaças cibernéticas, permitindo que indivíduos e organizações ajustem suas medidas de segurança de acordo com o nível de risco. Com esse sistema, oferecemos uma proteção robusta e acessível, garantindo que todos possam se beneficiar de uma navegação online mais segura e informada.
 
-Regardless of where the markdown page is placed within the repository, all image links are related to the project root as below:
+#### Verde: Baixo
 
-```markdown
-![img](/.images/sample-image.png)
-```
+Indica um baixo risco de atividade cibernética maliciosa com medidas preventivas de rotina recomendadas.
 
-![img](/.images/sample-image.png)
+#### Azul: Prontidão
 
-### `pre-commit` hook
+Significa um risco geral de aumento de atividades de hacking ou vírus, levando a ações como identificar sistemas vulneráveis e implementar contramedidas.
 
-`pre-commit` hook automatically detects the image files that are not referenced anywhere within the repository anymore and removes them.
+#### Amarelo: Elevado
 
-To enable this `pre-commit` hook - run the following command within the project root directory:
+Indica um risco significativo devido ao aumento da atividade maliciosa, requerendo monitoramento aumentado e implementação imediata de contramedidas.
 
-```shell
-chmod 755 .images/untrack-unused-images.sh; \
-ln --symbolic ../../.images/untrack-unused-images.sh .git/hooks/pre-commit
-```
+#### Laranja: Alto
 
-## markdownlint
+Denota um alto risco de danos ou interrupções severas, exigindo monitoramento de segurança mais rigoroso e a consideração de isolar redes menos críticas.
 
-- usage of style checker ([like this](https://github.com/DavidAnson/markdownlint)) which detects styling issues - is highly-appreciated
+#### Vermelho: Severo
 
-## VS Code
+Indica um risco severo resultando em interrupções generalizadas ou comprometimentos significativos, requerendo a desativação de conexões e o uso de métodos de comunicação alternativos.
 
-For [VS Code](https://code.visualstudio.com/) plenty of settings and extensions are available to simplify work with Markdown. The below is the list of the selected settings/extensions.
+## Proteção DNS
 
-EXTENSIONS ARE NOT INSTALLED AUTOMATICALLY - each extension needs to be installed individually. But the configuration for each extension is applied automatically.
+Ao utilizar nossos servidores DNS, você estará protegido contra as principais ameaças cibernéticas, além de receber proteção rápida e eficaz contra novas ameaças que surgirem. Nossos servidores DNS são constantemente atualizados e monitorados, garantindo uma defesa robusta contra ataques como phishing, malware e outras formas de cybercrime.
 
-Proposed VS Code **workspace** settings are located in [/.vscode/settings.json](/.vscode/settings.json). These settings include both vs-code-internal and extenstion-specific settings.
+Além disso, o uso de nossos servidores DNS contribuirá para a análise e monitoramento do nível de ameaças a nível nacional. Isso nos permite identificar rapidamente padrões de ataque e tendências emergentes, ajudando a reforçar a segurança digital do país como um todo. Com nossos servidores DNS, você terá a tranquilidade de saber que está sempre um passo à frente das ameaças cibernéticas.
 
-You may remove [/.vscode/](/.vscode/) directory if you don't use VS Code.
+Vale destacar que sua privacidade é uma prioridade para nós. Nenhuma informação pessoal é enviada e todos os logs são destruídos em 24 horas, assegurando que seus dados permaneçam seguros e confidenciais.
 
-### VS Code internal settings
+**Powered by CloudFlare**
 
-- auto-save files [/.vscode/settings.json#L9-L10](/.vscode/settings.json#L9-L10)
-- render new-lines on Markdown Preview (as github does) [/.vscode/settings.json#L12-L13](/.vscode/settings.json#L12-L13)
+### DNS para Navegadores e Smartphones - HTTPS
 
-### "Paste Image" extenstion
+https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
 
-home page: [https://marketplace.visualstudio.com/items?itemName=mushan.vscode-paste-image](https://marketplace.visualstudio.com/items?itemName=mushan.vscode-paste-image)
 
-installation from command palette (`Ctrl + P`): `ext install mushan.vscode-paste-image`
+### DNS para roteadores - IPv6
 
-allows pasting images from the clipboard directly into Markdown document by pressing `Ctrl + Alt + V` (by default).
+2a06:98c1:54::16:9c8d
 
-Every image is automatically saved in `/.images/` directory using an automatically-generated name and the project-root-related-link to that is pasted in the current markdown document.
 
-Preferences for this extension: [/.vscode/settings.json#L17-L31](/.vscode/settings.json#L17-L31)
+Instruções de configuração em nossa Wiki
 
-### "Markdown All in One" extension
+## Lab Análises de Ameaças
 
-home page: [https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
+O On-Sec.Org está dedicado à recepção de denúncias e avisos sobre possíveis sites criados para phishing afetar o território Nacional. Se você identificar uma URL suspeita, poderá enviá-la para o e-mail lab@on-sec.org para análise. Para que a análise seja realizada, é necessário preencher o seguinte modelo de relatório:
 
-installation from command palette (`Ctrl + P`): `ext install yzhang.markdown-all-in-one`
+**Modelo de Relatório:**
+- **URL Suspeita:**
+- **Empresa ou Alvo Afetado:**
+- **Explicação do Problema:**
 
-among those numerous features what this extension provides - there is one extra useful to generate/update a table of content.
+Relatórios incompletos ou com alvo em outros países e outras nacionalidades, não serão analisados. Caso a ameaça seja confirmada, o site será imediatamente bloqueado em nossos DNS e reportado aos principais sites de proteção da internet. Dessa forma, colaboramos para a segurança de todos os usuários, ajudando a prevenir ataques cibernéticos e a manter um ambiente digital mais seguro.
 
-Preferences for this extension: [/.vscode/settings.json#L35-L40](/.vscode/settings.json#L35-L40)
+## Relatórios
 
-### "markdownlint" extension
+Receba relatórios de análises detalhadas sobre as ameaças cibernéticas no Brasil.
 
-home page: [https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
+Mantemos uma vigilância contínua do cenário de ameaças, e, caso haja alteração no nível de ameaça, emitiremos alertas para garantir que todos estejam preparados e informados.
 
-installation from command palette (`Ctrl + P`): `ext install DavidAnson.vscode-markdownlint`
+Nossa organização se destaca por sua agilidade no âmbito nacional, superando outras empresas no setor, pois o foco em ameaças cibernéticas no Brasil é nossa prioridade.
 
-aforementioned [markdownlint style checker](#markdownlint) is available as [a plugin for VS Code](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint).
+Para obter mais informações ou relatar qualquer incidente, entre em contato conosco através do e-mail contato@on-sec.org.
+
+Nossa equipe está comprometida em fornecer informações precisas e atualizadas, ajudando a proteger indivíduos e organizações contra riscos cibernéticos emergentes.
+
+
