@@ -21,7 +21,7 @@ Desenvolvemos mecanismos simples de segurança que são fáceis de usar e trazem
 
 ## Níveis de Ameaça
 
-### Nível Atual de Ameaças - "Azul"
+### Nível Atual de Ameaças
 
 Cada um desses níveis fornece uma visão clara e precisa do estado atual das ameaças cibernéticas, permitindo que indivíduos e organizações ajustem suas medidas de segurança de acordo com o nível de risco. Com esse sistema, oferecemos uma proteção robusta e acessível, garantindo que todos possam se beneficiar de uma navegação online mais segura e informada.
 
