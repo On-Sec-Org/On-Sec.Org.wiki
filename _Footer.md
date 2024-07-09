@@ -6,7 +6,7 @@ O On-Sec.Org é uma organização sem fins lucrativos dedicada à proteção con
 
 **Contato:**
 - E-mail: [contato@on-sec.org](mailto:contato@on-sec.org)
-- Análises de ameaças: [lab@on-sec.org](mailto:lab@on-sec.org)
+- Análises de ameaças: [link](https://github.com/On-Sec-Org/On-Sec.Org/wiki/An%C3%A1lises-de-Amea%C3%A7as)
 
 **Serviços DNS:**
 - Navegadores e Smartphones (HTTPS): [https://ww2a0w3n9d.cloudflare-gateway.com/dns-query](https://ww2a0w3n9d.cloudflare-gateway.com/dns-query)
