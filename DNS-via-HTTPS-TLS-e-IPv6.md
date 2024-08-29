@@ -27,7 +27,7 @@ https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
 
 1. Abra o Mozilla Firefox.
 2. Digite `about:preferences#privacy` na barra de endereço e pressione Enter.
-3. Role para baixo até a seção "Proteção máxima" e clique em "Personalizado".
+3. Role para baixo até a seção "Ativa DNS sobre HTTPS" depois,"Proteção máxima" e clique em "Personalizado".
 4. Insira a seguinte URL:
 https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
 
