@@ -1,93 +1,79 @@
 # Observatório Nacional de Segurança Cibernética
 
-**Menu:**
+**On-Sec.Org** — Organização sem fins lucrativos dedicada à proteção cibernética no território nacional.
 
-- [Existência](#existência)
-- [Missão](#missão)
-- [Níveis de Ameaça](#níveis-de-ameaça)
-- [Proteção DNS](#proteção-dns)
-- [Lab Análises de Ameaças](#lab-análises-de-ameaças)
-- [Relatórios](#relatórios)
+---
 
-## Existência
+## Navegação
 
-O On-Sec.Org, uma organização sem fins lucrativos com foco nacional, foi criado como resposta às crescentes ameaças cibernéticas que afetam indivíduos e organizações em todo o mundo. Seu objetivo principal é proteger as pessoas e orientá-las para uma vida mais segura no meio digital.
+| Página | Descrição |
+|--------|-----------|
+| [Níveis de Ameaça](niveis-de-ameaca) | Situação atual das ameaças cibernéticas no Brasil |
+| [Proteção DNS](protecao-dns) | Configure nossos servidores DNS e proteja sua navegação |
+| [LAB Análises de Ameaças](lab-analises-de-ameacas) | Como funciona nosso laboratório e como enviar denúncias |
 
-## Missão
+---
+
+## Sobre o On-Sec.Org
+
+O On-Sec.Org foi criado como resposta às crescentes ameaças cibernéticas que afetam indivíduos e organizações em todo o Brasil. Nosso objetivo principal é proteger as pessoas e orientá-las para uma vida mais segura no meio digital.
 
 Reconhecemos que muitos se sentem desamparados diante das complexidades e dos perigos do ambiente online. Por isso, nossa missão é oferecer apoio, ferramentas e conhecimento necessários para que todos possam navegar na internet de forma segura e confiante, minimizando os riscos e enfrentando as ameaças cibernéticas com eficácia.
 
-Desenvolvemos mecanismos simples de segurança que são fáceis de usar e trazem grandes benefícios. Essas soluções foram projetadas para proporcionar uma proteção robusta sem complicar a vida dos usuários, garantindo que todos possam se beneficiar de uma navegação online mais segura.
+Desenvolvemos mecanismos simples de segurança, fáceis de usar e com grandes benefícios — projetados para proporcionar proteção robusta sem complicar a vida dos usuários.
 
-## Níveis de Ameaça
+---
 
-### Nível Atual de Ameaças
+## Nível Atual de Ameaças
 
-Cada um desses níveis fornece uma visão clara e precisa do estado atual das ameaças cibernéticas, permitindo que indivíduos e organizações ajustem suas medidas de segurança de acordo com o nível de risco. Com esse sistema, oferecemos uma proteção robusta e acessível, garantindo que todos possam se beneficiar de uma navegação online mais segura e informada.
+O sistema de níveis fornece uma visão clara e precisa do estado das ameaças cibernéticas no Brasil, calculado com base em logs de DNS nacionais e múltiplas fontes de inteligência cibernética.
 
-#### Verde: Baixo
+| Nível | Cor | Significado |
+|-------|-----|-------------|
+| Baixo | 🟢 Verde | Baixo risco — medidas preventivas de rotina recomendadas |
+| Prontidão | 🔵 Azul | Risco geral de aumento de atividades maliciosas |
+| Elevado | 🟡 Amarelo | Risco significativo — monitoramento e contramedidas imediatas |
+| Alto | 🟠 Laranja | Alto risco de danos — monitoramento rigoroso e isolamento de redes |
+| Severo | 🔴 Vermelho | Risco severo — desativação de conexões e protocolos de emergência |
 
-Indica um baixo risco de atividade cibernética maliciosa com medidas preventivas de rotina recomendadas.
+Veja detalhes e medidas recomendadas em [Níveis de Ameaça](niveis-de-ameaca).
 
-#### Azul: Prontidão
-
-Significa um risco geral de aumento de atividades de hacking ou vírus, levando a ações como identificar sistemas vulneráveis e implementar contramedidas.
-
-#### Amarelo: Elevado
-
-Indica um risco significativo devido ao aumento da atividade maliciosa, requerendo monitoramento aumentado e implementação imediata de contramedidas.
-
-#### Laranja: Alto
-
-Denota um alto risco de danos ou interrupções severas, exigindo monitoramento de segurança mais rigoroso e a consideração de isolar redes menos críticas.
-
-#### Vermelho: Severo
-
-Indica um risco severo resultando em interrupções generalizadas ou comprometimentos significativos, requerendo a desativação de conexões e o uso de métodos de comunicação alternativos.
+---
 
 ## Proteção DNS
 
-Ao utilizar nossos servidores DNS, você estará protegido contra as principais ameaças cibernéticas, além de receber proteção rápida e eficaz contra novas ameaças que surgirem. Nossos servidores DNS são constantemente atualizados e monitorados, garantindo uma defesa robusta contra ataques como phishing, malware e outras formas de cybercrime.
+Nossos servidores DNS protegem contra phishing, malware e outras ameaças cibernéticas, com bloqueio em tempo real e atualização contínua.
 
-Além disso, o uso de nossos servidores DNS contribuirá para a análise e monitoramento do nível de ameaças a nível nacional. Isso nos permite identificar rapidamente padrões de ataque e tendências emergentes, ajudando a reforçar a segurança digital do país como um todo. Com nossos servidores DNS, você terá a tranquilidade de saber que está sempre um passo à frente das ameaças cibernéticas.
-
-Vale destacar que sua privacidade é uma prioridade para nós. Nenhuma informação pessoal é enviada e todos os logs são destruídos em 24 horas, assegurando que seus dados permaneçam seguros e confidenciais.
-
-**Powered by CloudFlare**
-
-### DNS para Navegadores e Smartphones - HTTPS
-
+**DNS via HTTPS (navegadores e smartphones):**
+```
 https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
+```
 
-
-### DNS para roteadores - IPv6
-
+**DNS via IPv6 (roteadores):**
+```
 2a06:98c1:54::16:9c8d
+```
 
+> 🔒 Nenhuma informação pessoal é coletada. Todos os logs são destruídos em 24 horas.
 
-Instruções de configuração em nossa Wiki
+Instruções completas de configuração em [Proteção DNS](protecao-dns). **Powered by Cloudflare.**
 
-## Lab Análises de Ameaças
+---
 
-O On-Sec.Org está dedicado à recepção de denúncias e avisos sobre possíveis sites criados para phishing afetar o território Nacional. Se você identificar uma URL suspeita, poderá enviá-la para o e-mail lab@on-sec.org para análise. Para que a análise seja realizada, é necessário preencher o seguinte modelo de relatório:
+## Denuncie uma Ameaça
 
-**Modelo de Relatório:**
-- **URL Suspeita:**
-- **Empresa ou Alvo Afetado:**
-- **Explicação do Problema:**
+Identificou um site suspeito de phishing ou atividade maliciosa no Brasil? Envie sua denúncia para [lab@on-sec.org](mailto:lab@on-sec.org) com o modelo abaixo:
 
-Relatórios incompletos ou com alvo em outros países e outras nacionalidades, não serão analisados. Caso a ameaça seja confirmada, o site será imediatamente bloqueado em nossos DNS e reportado aos principais sites de proteção da internet. Dessa forma, colaboramos para a segurança de todos os usuários, ajudando a prevenir ataques cibernéticos e a manter um ambiente digital mais seguro.
+```
+URL Suspeita:
+Empresa ou Alvo Afetado:
+Explicação do Problema:
+```
 
-## Relatórios
+Após confirmação, o site é bloqueado em nossos servidores DNS e reportado aos principais serviços de proteção da internet. Saiba mais em [LAB Análises de Ameaças](lab-analises-de-ameacas).
 
-Receba relatórios de análises detalhadas sobre as ameaças cibernéticas no Brasil.
+---
 
-Mantemos uma vigilância contínua do cenário de ameaças, e, caso haja alteração no nível de ameaça, emitiremos alertas para garantir que todos estejam preparados e informados.
+## Contato
 
-Nossa organização se destaca por sua agilidade no âmbito nacional, superando outras empresas no setor, pois o foco em ameaças cibernéticas no Brasil é nossa prioridade.
-
-Para obter mais informações ou relatar qualquer incidente, entre em contato conosco através do e-mail contato@on-sec.org.
-
-Nossa equipe está comprometida em fornecer informações precisas e atualizadas, ajudando a proteger indivíduos e organizações contra riscos cibernéticos emergentes.
-
-
+Para informações, relatórios ou incidentes: [contato@on-sec.org](mailto:contato@on-sec.org)
