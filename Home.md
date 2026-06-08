@@ -9,8 +9,8 @@
 | Página | Descrição |
 |--------|-----------|
 | [Níveis de Ameaça](Níveis-de-Ameaças) | Situação atual das ameaças cibernéticas no Brasil |
-| [Proteção DNS](Proteção DNS) | Configure nossos servidores DNS e proteja sua navegação |
-| [LAB Análises de Ameaças](Análises de Ameaças) | Como funciona nosso laboratório e como enviar denúncias |
+| [Proteção DNS](Proteção-DNS) | Configure nossos servidores DNS e proteja sua navegação |
+| [LAB Análises de Ameaças](Análises-de-Ameaças) | Como funciona nosso laboratório e como enviar denúncias |
 
 ---
 
@@ -36,7 +36,7 @@ O sistema de níveis fornece uma visão clara e precisa do estado das ameaças c
 | Alto | 🟠 Laranja | Alto risco de danos — monitoramento rigoroso e isolamento de redes |
 | Severo | 🔴 Vermelho | Risco severo — desativação de conexões e protocolos de emergência |
 
-Veja detalhes e medidas recomendadas em [Níveis de Ameaça](niveis-de-ameaca).
+Veja detalhes e medidas recomendadas em [Níveis de Ameaça](Níveis-de-Ameaças).
 
 ---
 
@@ -56,7 +56,7 @@ https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
 
 > 🔒 Nenhuma informação pessoal é coletada. Todos os logs são destruídos em 24 horas.
 
-Instruções completas de configuração em [Proteção DNS](protecao-dns). **Powered by Cloudflare.**
+Instruções completas de configuração em [Proteção DNS](Proteção-DNS). **Powered by Cloudflare.**
 
 ---
 
@@ -70,7 +70,7 @@ Empresa ou Alvo Afetado:
 Explicação do Problema:
 ```
 
-Após confirmação, o site é bloqueado em nossos servidores DNS e reportado aos principais serviços de proteção da internet. Saiba mais em [LAB Análises de Ameaças](lab-analises-de-ameacas).
+Após confirmação, o site é bloqueado em nossos servidores DNS e reportado aos principais serviços de proteção da internet. Saiba mais em [LAB Análises de Ameaças](Análises-de-Ameaças).
 
 ---
 
