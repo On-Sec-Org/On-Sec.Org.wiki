@@ -1,109 +1,121 @@
-# Configuração de DNS via HTTPS e IPv6
+# Proteção DNS
 
 ## Introdução
 
-Os servidores DNS do Observatório Nacional de Segurança Cibernética oferecem proteção robusta contra ameaças cibernéticas, como phishing e malware, e são atualizados constantemente para garantir uma defesa eficaz. Esta página fornece um guia detalhado para configurar esses servidores DNS em navegadores, smartphones e roteadores caseiros.
+Ao utilizar nossos servidores DNS, você estará protegido contra as principais ameaças cibernéticas, além de receber proteção rápida e eficaz contra novas ameaças que surgirem. Nossos servidores são constantemente atualizados e monitorados, garantindo uma defesa robusta contra ataques como phishing, malware e outras formas de cibercrime.
 
-## Funcionamento do DNS via HTTPS
+Além disso, o uso de nossos servidores DNS contribui para a análise e monitoramento do nível de ameaças a nível nacional, permitindo identificar rapidamente padrões de ataque e tendências emergentes, ajudando a reforçar a segurança digital do país como um todo.
 
-DNS over HTTPS (DoH) é um protocolo para executar a resolução remota de Sistema de Nomes de Domínio (DNS) através do protocolo HTTPS. Este método melhora a privacidade e a segurança do usuário, impedindo que observadores de rede vejam as consultas DNS.
+> 🔒 **Privacidade:** Nenhuma informação pessoal é coletada e todos os logs são destruídos em 24 horas, assegurando que seus dados permaneçam seguros e confidenciais.
 
-## Funcionamento do DNS via IPv6
+**Powered by [Cloudflare](https://www.cloudflare.com)**
 
-IPv6 é a versão mais recente do Protocolo de Internet (IP) e fornece um número significativamente maior de endereços IP disponíveis. A configuração do DNS via IPv6 em roteadores permite uma resolução de nomes de domínio mais eficiente e segura.
+---
 
-## Configuração de DNS via HTTPS nos Principais Navegadores
+## Endereços DNS
 
-### Google Chrome
+### DNS para Navegadores e Smartphones — HTTPS (DoH)
 
-1. Abra o Google Chrome.
-2. Digite `chrome://settings/security` na barra de endereço e pressione Enter.
-3. Role para baixo até a seção "Usar DNS seguro" e ative a opção.
-4. Selecione "Escolher outro provedor" e insira a seguinte URL:
+```
 https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
+```
 
+### DNS para Roteadores — IPv6
 
-### Mozilla Firefox
-
-1. Abra o Mozilla Firefox.
-2. Digite `about:preferences#privacy` na barra de endereço e pressione Enter.
-3. Role para baixo até a seção "Ativa DNS sobre HTTPS" depois,"Proteção máxima" e clique em "Personalizado".
-4. Insira a seguinte URL:
-https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
-
-
-### Microsoft Edge
-
-1. Abra o Microsoft Edge.
-2. Digite `edge://settings/privacy` na barra de endereço e pressione Enter.
-3. Role para baixo até a seção "Segurança" e ative a opção "Use DNS seguro para especificar como procurar o endereço da rede".
-4. Selecione "Escolher um provedor de serviço" e insira a seguinte URL:
-https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
-
-
-## Configuração de DNS via HTTPS em Smartphones
-
-### Android
-
-1. Abra as configurações do seu dispositivo Android.
-2. Vá para "Rede e Internet" > "Avançado" > "DNS privado".
-3. Selecione "Nome do host do provedor DNS privado" e insira a seguinte URL:
-https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
-
-4. Toque em "Salvar".
-
-### iOS
-
-1. Abra as configurações do seu dispositivo iOS.
-2. Vá para "Wi-Fi" e toque no ícone "i" ao lado da rede Wi-Fi à qual você está conectado.
-3. Toque em "Configurar DNS" e selecione "Manual".
-4. Adicione o seguinte endereço:
-https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
-
-5. Toque em "Salvar".
-
-## Configuração de DNS via IPv6 nos Principais Roteadores Caseiros
-
-### Roteadores TP-Link
-
-1. Acesse o painel de administração do roteador através do navegador (geralmente `http://192.168.0.1` ou `http://192.168.1.1`).
-2. Faça login com suas credenciais.
-3. Vá para "Avançado" > "Rede" > "Internet".
-4. Encontre a seção "DNS" e insira o seguinte endereço IPv6:
+```
 2a06:98c1:54::16:9c8d
+```
 
-5. Salve as configurações e reinicie o roteador.
+---
 
-### Roteadores D-Link
+## Guia de Configuração
 
-1. Acesse o painel de administração do roteador através do navegador (geralmente `http://192.168.0.1` ou `http://192.168.1.1`).
-2. Faça login com suas credenciais.
-3. Vá para "Configurações" > "Configurações de Internet".
-4. Encontre a seção "DNS IPv6" e insira o seguinte endereço IPv6:
-2a06:98c1:54::16:9c8d
+### Navegadores
 
-5. Salve as configurações e reinicie o roteador.
+#### Google Chrome
 
-### Roteadores Linksys
+1. Acesse `chrome://settings/security` na barra de endereço.
+2. Role até **"Usar DNS seguro"** e ative a opção.
+3. Selecione **"Escolher outro provedor"** e insira:
+   ```
+   https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
+   ```
 
-1. Acesse o painel de administração do roteador através do navegador (geralmente `http://192.168.0.1` ou `http://192.168.1.1`).
-2. Faça login com suas credenciais.
-3. Vá para "Configurações" > "Configurações de Rede".
-4. Encontre a seção "DNS IPv6" e insira o seguinte endereço IPv6:
-2a06:98c1:54::16:9c8d
+#### Mozilla Firefox
 
-5. Salve as configurações e reinicie o roteador.
+1. Acesse `about:preferences#privacy` na barra de endereço.
+2. Role até **"DNS sobre HTTPS"**, selecione **"Proteção máxima"** e clique em **"Personalizado"**.
+3. Insira:
+   ```
+   https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
+   ```
 
-## Conclusão
+#### Microsoft Edge
 
-Configurar os servidores DNS do Observatório Nacional de Segurança Cibernética em seus dispositivos e roteadores ajuda a proteger contra ameaças cibernéticas e melhora a privacidade online. Siga os passos acima para configurar facilmente o DNS via HTTPS e IPv6.
+1. Acesse `edge://settings/privacy` na barra de endereço.
+2. Role até **"Segurança"** e ative **"Usar DNS seguro"**.
+3. Selecione **"Escolher um provedor de serviço"** e insira:
+   ```
+   https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
+   ```
+
+---
+
+### Smartphones
+
+#### Android
+
+1. Vá em **Configurações > Rede e Internet > Avançado > DNS privado**.
+2. Selecione **"Nome do host do provedor DNS privado"** e insira:
+   ```
+   https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
+   ```
+3. Toque em **Salvar**.
+
+#### iOS
+
+1. Vá em **Configurações > Wi-Fi** e toque no ícone **"i"** ao lado da rede conectada.
+2. Toque em **"Configurar DNS"** e selecione **"Manual"**.
+3. Adicione o endereço:
+   ```
+   https://ww2a0w3n9d.cloudflare-gateway.com/dns-query
+   ```
+4. Toque em **Salvar**.
+
+---
+
+### Roteadores (IPv6)
+
+#### TP-Link
+
+1. Acesse o painel em `http://192.168.0.1` ou `http://192.168.1.1`.
+2. Vá em **Avançado > Rede > Internet**.
+3. Na seção **DNS**, insira:
+   ```
+   2a06:98c1:54::16:9c8d
+   ```
+4. Salve e reinicie o roteador.
+
+#### D-Link
+
+1. Acesse o painel em `http://192.168.0.1` ou `http://192.168.1.1`.
+2. Vá em **Configurações > Configurações de Internet**.
+3. Na seção **DNS IPv6**, insira:
+   ```
+   2a06:98c1:54::16:9c8d
+   ```
+4. Salve e reinicie o roteador.
+
+#### Linksys
+
+1. Acesse o painel em `http://192.168.0.1` ou `http://192.168.1.1`.
+2. Vá em **Configurações > Configurações de Rede**.
+3. Na seção **DNS IPv6**, insira:
+   ```
+   2a06:98c1:54::16:9c8d
+   ```
+4. Salve e reinicie o roteador.
+
+---
 
 Para mais informações ou ajuda, entre em contato através do e-mail [contato@on-sec.org](mailto:contato@on-sec.org).
-
-
-
-
-
-
-
-
