@@ -8,9 +8,9 @@
 
 | Página | Descrição |
 |--------|-----------|
-| [Níveis de Ameaça](niveis-de-ameaca) | Situação atual das ameaças cibernéticas no Brasil |
-| [Proteção DNS](protecao-dns) | Configure nossos servidores DNS e proteja sua navegação |
-| [LAB Análises de Ameaças](lab-analises-de-ameacas) | Como funciona nosso laboratório e como enviar denúncias |
+| [Níveis de Ameaça](Níveis de Ameaças) | Situação atual das ameaças cibernéticas no Brasil |
+| [Proteção DNS](Proteção DNS) | Configure nossos servidores DNS e proteja sua navegação |
+| [LAB Análises de Ameaças](Análises de Ameaças) | Como funciona nosso laboratório e como enviar denúncias |
 
 ---
 
